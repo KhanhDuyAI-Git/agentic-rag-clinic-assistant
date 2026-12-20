@@ -16,7 +16,10 @@ harness.
 
 ## Demo
 
-src="docs/images/demo.mp4" controls muted>
+
+https://github.com/user-attachments/assets/ebbd1733-0154-45a0-87ac-3009f12a2ded
+
+
 
 *Live demo: a booking request streams the answer token-by-token while
 the right panel shows each pipeline stage (LLM round → validate →

@@ -15,7 +15,9 @@ harness.
 > project, not a production system.
 
 ## Demo
+
 https://github.com/user-attachments/assets/012c3cc0-2264-4f57-988f-809bc258a053
+
 *Live demo: a booking request streams the answer token-by-token while
 the right panel shows each pipeline stage (LLM round → validate →
 run_tool → ToolMessage) lighting up over SSE.*

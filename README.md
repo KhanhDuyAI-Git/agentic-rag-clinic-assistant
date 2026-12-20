@@ -16,9 +16,11 @@ harness.
 
 ## Demo
 
-![Live demo: a booking request streams the answer token-by-token while
- the right panel shows each pipeline stage (LLM round → validate →
- run_tool → ToolMessage) lighting up over SSE](docs/images/demo.gif)
+<video src="docs/images/demo.mp4" controls muted></video>
+
+*Live demo: a booking request streams the answer token-by-token while
+the right panel shows each pipeline stage (LLM round → validate →
+run_tool → ToolMessage) lighting up over SSE.*
 
 ## Features
 
